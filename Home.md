@@ -4,7 +4,7 @@
 ![Use Case Diagram](http://ww1.sinaimg.cn/large/893f86eegw1f58gfrtealj20pa0ly0ui.jpg)
 
 ## 2.  Domain Model
-![Domain Model](http://ww4.sinaimg.cn/large/893f86eegw1f5fjgruxg7j21iq0j677g.jpg)
+![Domain Model](http://ww1.sinaimg.cn/large/893f86eegw1f5fjj0h0fcj21iq0j6dj4.jpg)
 
 ## 3.  UI Prototype  
 
