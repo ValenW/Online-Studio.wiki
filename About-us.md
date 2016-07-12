@@ -6,7 +6,7 @@
 |----|----|
 |Zaihua Lin| linzh27@mail2.sysu.edu.cn|
 |Wenlong Wang|wwl0816@qq.com|
-|JunFan Lin|xxx@xx.com|
+|JunFan Lin|982331599@qq.com|
 |JiaHao He|hejh25@mail2.sysu.edu.cn|
 |Jiangchuan Hu|xxx@xx.com|
 |Yiting Lin|xxx@xx.com|
